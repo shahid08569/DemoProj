@@ -1,0 +1,7 @@
+{
+  "name": "DemoProj",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
